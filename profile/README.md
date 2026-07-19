@@ -2,7 +2,7 @@
 
 ReConvert optimizes the Thank You page and checkout with AI upsells, post‑purchase offers, and surveys.
 
-[![Download ReConvert Upsell & Cross Sell](https://img.shields.io/badge/Download-ReConvert_Upsell_&_Cross_Sell-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download ReConvert Upsell & Cross Sell](https://img.shields.io/badge/Download-ReConvert_Upsell_&_Cross_Sell-blueviolet)](https://jaymieagostiniqwhew.github.io/.github/ReConvert-Upsell)
 
 ---
 
